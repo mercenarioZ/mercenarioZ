@@ -11,24 +11,24 @@
 </blockquote>
 
 <h4>
-  <strong>🥭 <u>Title:</u></strong> Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen
+  <strong>🥭 <u>Title:</u></strong> Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.
 </h4>
 
-<h4>🌿 <u>English Title:</u> Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)</h4>
+<h4>🌿 <u>English Title:</u> Love Unseen Beneath the Clear Night Sky</h4>
 
-<img align="right" width="170" src=https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx44-MG5I672UbWAy.png />
+<img align="right" width="170" src=https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202269-7KNj8s2fSsJJ.jpg />
 
-<h4>🌱 Score: 8.5/10</h4>
+<h4>🌱 Score: 8.4/10</h4>
 
-<h4>🌲 Type: OVA</h4>
+<h4>🌲 Type: TV</h4>
 
-<h4>🌴 Aired: 1999</h4>
+<h4>🌴 Aired: 2026</h4>
 
-<h4>🌵 Genres: Action, Drama, Romance</h4>
+<h4>🌵 Genres: Drama, Romance</h4>
 
-<h4>🥑 Episodes: 4</h4>
+<h4>🥑 Episodes: 12</h4>
 
 <br />
 
-🍂 *More information: [Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen](https://anilist.co/anime/44)*
+🍂 *More information: [Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.](https://anilist.co/anime/202269)*
 
